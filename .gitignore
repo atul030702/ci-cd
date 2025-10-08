@@ -1,0 +1,7 @@
+node_modules/
+.turbo
+.env.local
+.env
+.env.dev
+.env.production
+package-lock.json
